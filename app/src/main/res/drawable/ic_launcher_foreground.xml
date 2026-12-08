@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- soundbox body -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M32,33h18a8,8 0,0 1,8 8v26a8,8 0,0 1,-8 8h-18a8,8 0,0 1,-8 -8v-26a8,8 0,0 1,8 -8z" />
+    <!-- rupee glyph -->
+    <path android:strokeColor="#FFE5326A" android:strokeWidth="3.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M33,43H49M33,49H49M33,43H38C44,43 46,46 46,49.5C46,53 43,56 38,56H34L45,67" />
+    <!-- sound waves -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.6"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M62,46A10,10 0,0 1,62 62" />
+    <path android:strokeColor="#E6FFFFFF" android:strokeWidth="3.6"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M67,41A16,16 0,0 1,67 67" />
+    <path android:strokeColor="#B3FFFFFF" android:strokeWidth="3.6"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M72,36A22,22 0,0 1,72 72" />
+</vector>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="{{SCHEME}}">
+<style>
+  :root {
+    --bg: {{BG}}; --surface: {{SURFACE}}; --text: {{TEXT}}; --muted: {{MUTED}};
+    --primary: {{PRIMARY}}; --primary-soft: {{PRIMARY_SOFT}}; --outline: {{OUTLINE}};
+    --g1: {{G1}}; --g2: {{G2}};
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Roboto", "Noto Sans", sans-serif; font-size: 15px; line-height: 1.6; }
+  .wrap { padding: 8px 18px 40px; }
+  .hero { border-radius: 24px; padding: 22px 20px; color: #fff;
+    background: linear-gradient(135deg, var(--g1), var(--g2)); margin-bottom: 18px; }
+  .hero h1 { margin: 0 0 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.3px; }
+  .hero p { margin: 0; opacity: .92; font-size: 13px; color: #fff; }
+  .chips { margin-top: 12px; }
+  .chip { display: inline-block; color: #fff; background: rgba(255,255,255,.22); border-radius: 999px;
+    padding: 4px 10px; font-size: 12px; font-weight: 600; margin: 4px 6px 0 0; }
+  .card { background: var(--surface); border: 1px solid var(--outline); border-radius: 20px;
+    padding: 4px 18px 10px; margin-bottom: 12px; }
+  h2 { font-size: 16px; margin: 14px 0 6px; color: var(--primary); display: flex; align-items: center; }
+  h2 .n { display: inline-flex; width: 24px; height: 24px; border-radius: 8px; align-items: center; justify-content: center;
+    background: var(--primary-soft); color: var(--primary); font-size: 12px; font-weight: 800; margin-right: 8px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .callout { background: var(--primary-soft); border-radius: 16px; padding: 12px 14px; margin: 10px 0; font-size: 14px; }
+  b { font-weight: 700; }
+  .foot { text-align: center; color: var(--muted); font-size: 12px; margin-top: 18px; }
+</style>
+</head>
+<body><div class="wrap">
+<div class="hero">
+  <h1>Privacy Policy</h1>
+  <p>{{APP_NAME}} · version {{VERSION}} · Effective 8 December 2026</p>
+  <div class="chips"><span class="chip">No internet permission</span><span class="chip">No ads</span><span class="chip">No account</span></div>
+</div>
+
+<div class="callout"><b>The short version:</b> your payment data never leaves your phone. {{APP_NAME}} has no internet permission, so it physically cannot upload anything.</div>
+
+<div class="card">
+  <h2><span class="n">1</span>Notification access</h2>
+  <p>To announce payments, Android requires the App to have notification access. Android delivers all notifications to the listener, but the App:</p>
+  <ul>
+    <li>immediately ignores every notification that is not from a UPI app on its allow-list (you can switch apps on/off in <b>Settings → Payment apps</b>);</li>
+    <li>ignores UPI app notifications that are not "money received" (for example debits, requests, offers or OTPs);</li>
+    <li>never reads or stores chats, OTPs, emails or any other app's notifications.</li>
+  </ul>
+
+  <h2><span class="n">2</span>What is stored, and where</h2>
+  <p>For each detected payment the App stores, <b>only on your device</b>: amount, sender name (if shown in the notification), source app, time, a short copy of that notification's text, and any note or star you add. Your settings and chosen theme, chime and voice are also stored locally.</p>
+
+  <h2><span class="n">3</span>What is shared</h2>
+  <p>Nothing. The App does not include analytics, advertising or crash-reporting SDKs and has no internet access. Data leaves your phone only when <b>you</b> choose to export a CSV file or share a QR image using Android's share sheet.</p>
+
+  <h2><span class="n">4</span>Text-to-speech</h2>
+  <p>Announcements use the text-to-speech engine installed on your phone (for example Google Speech Services). Please see that engine's own privacy policy. Most engines work offline once voice data is installed.</p>
+
+  <h2><span class="n">5</span>Backups</h2>
+  <p>If Android backup is enabled on your device, Android may include the App's local data in your personal device backup, encrypted under your Google account. You can turn this off in system settings.</p>
+
+  <h2><span class="n">6</span>Your control</h2>
+  <ul>
+    <li>Delete one entry from its detail sheet, or everything via <b>Settings → Delete all payment history</b>.</li>
+    <li>Revoke notification access at any time in Android settings. The App then stops working immediately.</li>
+    <li>Uninstalling the App removes all its data from the device.</li>
+  </ul>
+
+  <h2><span class="n">7</span>Children</h2>
+  <p>The App is a business utility and is not directed at children under 13.</p>
+
+  <h2><span class="n">8</span>Changes</h2>
+  <p>We will show any change to this policy inside the App with a new effective date.</p>
+</div>
+
+<p class="muted">Questions or requests? Use the contact details on our Play Store listing.</p>
+<div class="foot">© 2026 {{APP_NAME}} · Your data, your phone.</div>
+</div></body></html>

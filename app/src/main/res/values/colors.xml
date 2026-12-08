@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_saffron">#FFFF9A1F</color>
+    <color name="brand_magenta">#FFF2386B</color>
+    <color name="brand_violet">#FF6A2FD6</color>
+    <color name="splash_bg">#FF140B24</color>
+    <color name="widget_bg_start">#FFF2386B</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

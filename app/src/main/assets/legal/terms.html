@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="{{SCHEME}}">
+<style>
+  :root {
+    --bg: {{BG}}; --surface: {{SURFACE}}; --text: {{TEXT}}; --muted: {{MUTED}};
+    --primary: {{PRIMARY}}; --primary-soft: {{PRIMARY_SOFT}}; --outline: {{OUTLINE}};
+    --g1: {{G1}}; --g2: {{G2}};
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Roboto", "Noto Sans", sans-serif; font-size: 15px; line-height: 1.6; }
+  .wrap { padding: 8px 18px 40px; }
+  .hero { border-radius: 24px; padding: 22px 20px; color: #fff;
+    background: linear-gradient(135deg, var(--g1), var(--g2)); margin-bottom: 18px; }
+  .hero h1 { margin: 0 0 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.3px; }
+  .hero p { margin: 0; opacity: .92; font-size: 13px; color: #fff; }
+  .chips { margin-top: 12px; }
+  .chip { display: inline-block; color: #fff; background: rgba(255,255,255,.22); border-radius: 999px;
+    padding: 4px 10px; font-size: 12px; font-weight: 600; margin: 4px 6px 0 0; }
+  .card { background: var(--surface); border: 1px solid var(--outline); border-radius: 20px;
+    padding: 4px 18px 10px; margin-bottom: 12px; }
+  h2 { font-size: 16px; margin: 14px 0 6px; color: var(--primary); display: flex; align-items: center; }
+  h2 .n { display: inline-flex; width: 24px; height: 24px; border-radius: 8px; align-items: center; justify-content: center;
+    background: var(--primary-soft); color: var(--primary); font-size: 12px; font-weight: 800; margin-right: 8px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .callout { background: var(--primary-soft); border-radius: 16px; padding: 12px 14px; margin: 10px 0; font-size: 14px; }
+  b { font-weight: 700; }
+  .foot { text-align: center; color: var(--muted); font-size: 12px; margin-top: 18px; }
+</style>
+</head>
+<body><div class="wrap">
+<div class="hero">
+  <h1>Terms &amp; Conditions</h1>
+  <p>{{APP_NAME}} · version {{VERSION}} · Effective 8 December 2026</p>
+  <div class="chips"><span class="chip">Free core features</span><span class="chip">No AutoPay</span><span class="chip">Offline</span></div>
+</div>
+
+<div class="callout"><b>In short:</b> {{APP_NAME}} reads payment notifications on your phone and speaks them aloud. It is a convenience tool. Always confirm payments in your bank or UPI app before handing over goods.</div>
+
+<div class="card">
+  <h2><span class="n">1</span>Acceptance</h2>
+  <p>By installing or using {{APP_NAME}} ("the App") you agree to these Terms &amp; Conditions and to our Privacy Policy. If you do not agree, please uninstall the App.</p>
+
+  <h2><span class="n">2</span>What the App does</h2>
+  <p>The App uses Android's notification listener to detect "money received" notifications from UPI apps that you choose, and announces the amount (and optionally the sender) with your phone's text-to-speech engine. It can also show history, insights, a home-screen widget and a UPI QR code built from the UPI ID you enter.</p>
+
+  <h2><span class="n">3</span>What the App does not do</h2>
+  <ul>
+    <li>It is <b>not</b> a payment, banking or financial-services app. It does not send, receive, hold or verify money.</li>
+    <li>It never asks for your UPI PIN, OTP, card or bank details.</li>
+    <li>It is not affiliated with, endorsed by or sponsored by NPCI, Google Pay, PhonePe, Paytm, BHIM, any bank or any other payment provider. Their names are used only to describe compatibility.</li>
+  </ul>
+
+  <h2><span class="n">4</span>No guarantee of announcements</h2>
+  <p>Announcements depend on notifications sent by third-party apps, your phone's battery and background-app settings, volume and text-to-speech engine. Notifications can be delayed, changed, grouped or not sent at all. We therefore do not guarantee that every payment is announced, or announced correctly. <b>Do not treat an announcement, or the absence of one, as proof of payment.</b></p>
+
+  <h2><span class="n">5</span>Fake notifications</h2>
+  <p>The App only reacts to notifications from an allow-list of UPI apps installed on your phone, but it cannot detect a fraudulent payment screen shown on a customer's phone. Verify large payments in your own UPI or bank app.</p>
+
+  <h2><span class="n">6</span>Store</h2>
+  <p>All themes, chimes, voices and announcement styles in the Store are currently free. If paid features are ever introduced, they will be clearly marked, sold only through Google Play, and will never use UPI AutoPay mandates.</p>
+
+  <h2><span class="n">7</span>Acceptable use</h2>
+  <p>Do not use the App to read notifications from devices you do not own or have permission to use, or in any way that breaks the law.</p>
+
+  <h2><span class="n">8</span>Limitation of liability</h2>
+  <p>The App is provided "as is". To the maximum extent permitted by law we are not liable for any loss, including lost sales or fraud, arising from missed, delayed, duplicated or incorrect announcements or from use of the App.</p>
+
+  <h2><span class="n">9</span>Changes</h2>
+  <p>We may update these Terms. The updated version will be shown in the App with a new effective date. Continued use means you accept the changes.</p>
+
+  <h2><span class="n">10</span>Governing law</h2>
+  <p>These Terms are governed by the laws of India.</p>
+</div>
+
+<p class="muted">Questions? Use the contact details on our Play Store listing.</p>
+<div class="foot">© 2026 {{APP_NAME}} · Made with care in India</div>
+</div></body></html>
